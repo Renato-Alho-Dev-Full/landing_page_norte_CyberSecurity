@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Norte-CyberSecurity | Proteção Digital Avançada</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+
+    <header class="navbar" id="header">
+        <div class="nav-container">
+            <a href="#" class="logo" aria-label="Norte-CyberSecurity Home">
+                <i class="fa-solid fa-shield-halved text-neon"></i> Norte<span class="text-neon">-Cyber</span>
+            </a>
+            
+            <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menu de navegação">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#servicos" class="nav-link">Serviços</a></li>
+                    <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                    <li>
+                        <button class="btn-login" id="btn-login" aria-label="Entrar na área do cliente para saber mais sobre serviços">
+                            <i class="fa-solid fa-lock"></i> Entrar
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-container container animate-hidden">
+            <div class="hero-content">
+                <span class="badge"><i class="fa-solid fa-circle-dot"></i> Operação 24/7 Ativa</span>
+                <h1 class="hero-title">
+                    Protegendo dados na <br>
+                    <span class="text-gradient">Fronteira Digital</span>
+                </h1>
+                <p class="hero-description">
+                    A Norte-CyberSecurity implementa defesas inteligentes, auditorias de código e blindagem de infraestrutura para empresas que não podem se dar ao luxo de parar.
+                </p>
+                <div class="hero-actions">
+                    <a href="#contato" class="btn btn-primary">Fale com um Especialista</a>
+                    <a href="#servicos" class="btn btn-secondary">Conhecer Soluções</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="cyber-shield-widget">
+                    <div class="scanner-line"></div>
+                    <i class="fa-solid fa-user-shield central-icon"></i>
+                    <div class="status-panel">
+                        <span>SYS_STATUS: <strong class="text-neon">SECURE</strong></span>
+                        <span>DEFENSE_LEVEL: <strong>99.8%</strong></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicos" class="services-section">
+        <div class="container">
+            <div class="section-header animate-hidden">
+                <h2 class="section-title">Nossas Soluções</h2>
+                <p class="section-subtitle">Blindagem completa para sua infraestrutura tecnológica</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="card glass-card animate-hidden">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-user-secret"></i>
+                    </div>
+                    <h3>Pentest Avançado</h3>
+                    <p>Simulação de ataques cibernéticos reais para identificar e corrigir vulnerabilidades críticas no seu sistema antes dos invasores.</p>
+                    <a href="#contato" class="card-link">Saber mais <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <div class="card glass-card animate-hidden">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-network-wired"></i>
+                    </div>
+                    <h3>Monitoramento SOC 24/7</h3>
+                    <p>Central de operações de segurança dedicada monitorando sua rede em tempo real contra anomalias e tentativas de intrusão.</p>
+                    <a href="#contato" class="card-link">Saber mais <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <div class="card glass-card animate-hidden">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-file-shield"></i>
+                    </div>
+                    <h3>Adequação LGPD</h3>
+                    <p>Consultoria jurídica e técnica completa para garantir que os dados da sua empresa e clientes estejam em total conformidade com a lei.</p>
+                    <a href="#contato" class="card-link">Saber mais <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper glass-card animate-hidden">
+                <div class="contact-info">
+                    <h2 class="text-gradient">Inicie sua Defesa</h2>
+                    <p>Preencha os dados ao lado. Nosso time de engenheiros de segurança entrará em contato em menos de 15 minutos.</p>
+                    
+                    <div class="info-items">
+                        <div class="info-item">
+                            <i class="fa-solid fa-envelope text-neon"></i>
+                            <span>contato@nortecyber.com</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-solid fa-location-dot text-neon"></i>
+                            <span>Belém - Pará - Amazônia</span>
+                        </div>
+                    </div>
+                </div>
+
+                <form id="form-contato" class="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="nome">Nome Completo</label>
+                        <input type="text" id="nome" name="nome" required placeholder="Ex: Renato Alho">
+                        <span class="error-message" id="error-nome" aria-live="polite"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-mail Corporativo</label>
+                        <input type="email" id="email" name="email" required placeholder="Ex: seu@negocio.com">
+                        <span class="error-message" id="error-email" aria-live="polite"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem / Desafio Atual</label>
+                        <textarea id="mensagem" name="mensagem" rows="4" required placeholder="Descreva brevemente sua necessidade de segurança..."></textarea>
+                        <span class="error-message" id="error-mensagem" aria-live="polite"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block">
+                        <span class="btn-text">Enviar Solicitação</span>
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal" id="login-modal" aria-hidden="true" role="dialog">
+        <div class="modal-content glass-card">
+            <button class="close-modal" id="close-modal" aria-label="Fechar modal">&times;</button>
+            <div class="modal-header">
+                <h3><i class="fa-solid fa-terminal text-neon"></i> Autenticação Requerida</h3>
+                <p>Acesse o painel para verificar o catálogo completo de serviços e relatórios de segurança.</p>
+            </div>
+            <form class="modal-form" id="modal-form">
+                <div class="form-group">
+                    <label for="modal-user">Usuário / Token</label>
+                    <input type="text" id="modal-user" placeholder="Insira seu identificador">
+                </div>
+                <div class="form-group">
+                    <label for="modal-pass">Senha Criptografada</label>
+                    <input type="password" id="modal-pass" placeholder="••••••••">
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Acessar Console</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Norte-CyberSecurity. Todos os direitos reservados. Protegendo a Amazônia e o Mundo.</p>
+            <div class="footer-socials">
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
